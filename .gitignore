@@ -1,0 +1,25 @@
+# This working folder also contains a private library. Publish only source and docs.
+/*
+!/.gitignore
+!/.env.example
+!/README.md
+!/WALKTHROUGH.md
+!/requirements.txt
+!/*.py
+
+# Keep private inputs, secrets, generated files and experiment notes local.
+.env
+.env.*
+!.env.example
+/data/
+/txt/
+/db/
+/project.md
+*.pdf
+*.log
+*.sqlite*
+*.db*
+*.pem
+*.key
+__pycache__/
+.venv/
